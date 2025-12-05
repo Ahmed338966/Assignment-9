@@ -40,7 +40,7 @@
                 </div>
             </div>
             <div class="col-md-4 mb-3">
-                <div class="stats-card">
+                <div class="stats-card" >
                     <i class="fas fa-heart-pulse"></i>
                     <h3 id="emergencyCount">0</h3>
                     <p class="mb-0">Emergency</p>
@@ -57,6 +57,7 @@
                 </div>
             </div>
         </div>
+       
         <ul class="nav nav-tabs" id="myTab" role="tablist">
             <li class="nav-item" role="presentation">
                 <button class="nav-link active" id="all-tab" data-bs-toggle="tab" data-bs-target="#all" type="button" role="tab">
@@ -74,17 +75,23 @@
                 </button>
             </li>
         </ul>
+       
         <div class="tab-content" id="myTabContent">
+            
             <div class="tab-pane fade show active" id="all" role="tabpanel">
                 <div class="row" id="contactsGrid">
+                
                 </div>
             </div>
+
             <div class="tab-pane fade" id="favorites" role="tabpanel">
                 <div class="row" id="favoritesGrid">
+                   
                 </div>
             </div>
             <div class="tab-pane fade" id="emergency" role="tabpanel">
                 <div class="row" id="emergencyGrid">
+                 
                 </div>
             </div>
         </div>
@@ -124,7 +131,7 @@
                         <div class="row">
                             <div class="col-md-6 mb-3">
                                 <label class="form-label">Group</label>
-                                <select id="" class="form-select">
+                                <select id="contactGroup" class="form-select">
                                     <option value="">Select Group</option>
                                     <option value="Family">Family</option>
                                     <option value="Friends">Friends</option>
@@ -138,6 +145,7 @@
                                 <textarea id="contactNotes" class="form-control" rows="1"></textarea>
                             </div>
                         </div>
+                      
               <div class="mb-3">
                 <div class="form-check form-check-inline">
                   <input
